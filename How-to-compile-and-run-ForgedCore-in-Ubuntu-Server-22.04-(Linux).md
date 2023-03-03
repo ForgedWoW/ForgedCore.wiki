@@ -95,6 +95,7 @@ Open the `auth` database and find the `realmlist` table. You need to edit the `a
 # Client Configuration
 Go to your WoW client folder, and find `_retail_/WTF/Config.wtf`, open and update the `SET portal 'US'` field with:
 - SET portal 'yourserversIP'
+
 You also need a custom launcher called Arctium that can be found in [Arctium WoW Launcher](https://arctium.io/wow).
 
 Lastly you have to give permissions to your server's folder:
