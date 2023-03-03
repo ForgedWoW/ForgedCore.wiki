@@ -1,4 +1,3 @@
-# How to compile and run ForgedCore in Ubuntu Server 22.04 (Linux)
 ## Prerequisites
 First of all you need to clone the repository, preferably with your own fork:
 ```
