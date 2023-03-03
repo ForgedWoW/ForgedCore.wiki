@@ -21,6 +21,12 @@ Install the runtime:
 ```
 sudo apt install -y dotnet-runtime-7.0
 ```
+
+Install MariaDB (or MySQL if you prefer):
+```
+sudo apt install -y mariadb-server mariadb-client libmariadb-dev libmariadb-dev-compat
+```
+
 ## Compiling
 Now you need to compile the BNetServer and WorldServer executables for Ubuntu systems
 First compile BNetServer:
@@ -34,9 +40,26 @@ The same is done with WorldServer:
 cd $HOME/forgedcore/Source/WorldServer
 dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver
 ```
+(After compiling it's recommended to read TrinityCore's guide since the following steps are similar: https://www.trinitycore.info/en/install/Server-Setup)
 
-***Work in progress
-- Database
+## Database
+Download the latest full database from TrinityCore: https://github.com/TrinityCore/TrinityCore/releases
+To create the 4 databases auth, characters, world and hotfixes you can execute TC Create script: https://github.com/TrinityCore/TrinityCore/blob/master/sql/create/create_mysql.sql
+Download the script in your server, for example in $HOME/extras, to run it you have to login in MySQL (MariaDB) with:
+```
+mysql -u root -p
+```
+When it asks the password, the default password is blank (empty password). If you change your password write it down in a secure place.
+Once logged as root, execute the script:
+```
+mysql> source $HOME/extras/create_mysql.sql;
+```
+This will create the databases, and you can view them with a SQL Client like [DBeaver](https://dbeaver.io/) (recommended) or [HeidiSQL](https://www.heidisql.com/), if you view it from another computer configure SSH conection to the database.
+
+
+## Server Setup
+
+**Work in progress
 - Conf files
 - Networking
 - Client configuration
