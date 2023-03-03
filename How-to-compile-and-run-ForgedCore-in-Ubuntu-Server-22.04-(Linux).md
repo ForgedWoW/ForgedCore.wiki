@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 First of all you need to clone the repository, preferably with your own fork:
 ```
 git clone git@github.com:ForgedWoW/ForgedCore.git $HOME/forgedcore
@@ -28,7 +28,7 @@ Install MariaDB (or MySQL if you prefer):
 sudo apt install -y mariadb-server mariadb-client libmariadb-dev libmariadb-dev-compat
 ```
 
-## Compiling
+# Compiling
 Now you need to compile the BNetServer and WorldServer executables for Ubuntu systems.
 
 First compile BNetServer:
@@ -45,7 +45,7 @@ dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver
 ```
 (After compiling it's recommended to read TrinityCore's guide since the following steps are similar: https://www.trinitycore.info/en/install/Server-Setup)
 
-## Database
+# Database
 Download the latest full database from TrinityCore: https://github.com/TrinityCore/TrinityCore/releases
 
 To create the 4 databases auth, characters, world and hotfixes you can execute TC Create script: https://github.com/TrinityCore/TrinityCore/blob/master/sql/create/create_mysql.sql
@@ -63,7 +63,7 @@ mysql> source $HOME/extras/create_mysql.sql;
 This will create the databases, and you can view them with a SQL Client like [DBeaver](https://dbeaver.io/) (recommended) or [HeidiSQL](https://www.heidisql.com/), if you view it from another computer configure SSH conection to the database.
 
 
-## Server Setup
+# Server Setup
 It is needed to extract certain files from the World of Warcraft client. You will need to match the client version indicated in the [Readme](https://github.com/ForgedWoW/ForgedCore). 
 The client it's not provided and the optimal way to get it is from [Battle.net](https://www.battle.net). 
 The extractors are the same as TrinityCore, and sometimes the extracted data can be found in [TC Arctium](https://tc.arctium.io/master/). You can place the extracted (or downloaded) data in $HOME/forgedserver/Data.
