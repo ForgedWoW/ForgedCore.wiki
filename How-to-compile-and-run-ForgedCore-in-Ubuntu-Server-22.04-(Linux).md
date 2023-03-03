@@ -89,8 +89,8 @@ If you decided to open your server to the public you need to enter your router's
 - 8086
 
 Open the `auth` database and find the `realmlist` table. You need to edit the `address` field according to your needs:
-LAN IP (192.168.x.x) - If you are running the server on a different computer from where you run WoW, but all the computers involved are on the same network (router) use that computer's Local Area Network IP.
-External IP – If you want other people to connect to your server, use your external IP. Visit [What Is My IP](http://www.whatismyip.com/) to find your external IP address.
+- LAN IP (192.168.x.x) - If you are running the server on a different computer from where you run WoW, but all the computers involved are on the same network (router) use that computer's Local Area Network IP.
+- External IP – If you want other people to connect to your server, use your external IP. Visit [What Is My IP](http://www.whatismyip.com/) to find your external IP address.
 
 # Client Configuration
 Go to your WoW client folder, and find `_retail_/WTF/Config.wtf`, open and update the `SET portal 'US'` field with:
