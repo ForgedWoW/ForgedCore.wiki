@@ -34,14 +34,14 @@ Now you need to compile the BNetServer and WorldServer executables for Ubuntu sy
 First compile BNetServer:
 ```
 cd $HOME/forgedcore/Source/BNetServer
-dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver --no-self-contained
+dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver --self-contained
 ```
 (you can choose any folder as output for the executables but my suggestion is to have them outside of the repository folder)
 
 The same is done with WorldServer:
 ```
 cd $HOME/forgedcore/Source/WorldServer
-dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver --no-self-contained
+dotnet build --runtime ubuntu.22.04-x64 --output $HOME/forgedserver --self-contained
 ```
 (After compiling it's recommended to read TrinityCore's guide since the following steps are similar: https://www.trinitycore.info/en/install/Server-Setup)
 
